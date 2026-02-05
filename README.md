@@ -1,2 +1,4 @@
-# Zephyr-Arbitrary-Waveform-Generator
-Z-AWG is a portable, open-source arbitrary waveform generator that uses an multicore architecture (Baremetal + ZephyrRTOS). 
+# Arbitrary-Waveform-Generator
+AWG is a high-performance, portable instrumentation tool designed to turn the Raspberry Pi Pico 2 (RP2350) into a professional-grade signal generator.
+
+It bridges the gap between expensive benchtop equipment and hobbyist tools by achieving 100+ MSPS (Mega Samples Per Second) signal synthesis.  
